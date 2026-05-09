@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOME</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+    <!-- CABECERA -->
+    <header>
+        <div class="logo">
+            <a href="/index.html">
+                <img src="/img/logowhite.png" alt="Logo">
+            </a>
+        </div>
+    </header>
+
+    <!-- BOTON RETORNO -->
+    <div class="contenedor-retorno">
+        <button class="btn-retorno" onclick="history.back()">
+            <i class="bi bi-caret-left-fill"></i> Volver
+        </button>
+    </div>
+    
+    <!-- CONTENIDO -->
+    <main class="contenido-some">
+        <section class="titulo-seccion">
+            <h1>SOME</h1>
+        </section>
+
+        <!-- Descripción de somes -->
+        <section class="card-descriptivo">
+            <div class="texto-descriptivo">
+                <p>Los mesones de atención SOME (Servicio de Orientación Médica Estadística) son lugares habilitados para poder agendar citas, 
+                solicitar procedimientos, inscripción y orientación para pacientes. </p>
+                <p>En nuestro CESFAM contamos con los diferentes somes:</p>
+                <ul>
+                    <li>SOME central: En el SOME central, se realizan inscripciones al CESFAM, se entregan horas de atención, 
+                        confirmación de horas y se entrega información administrativa</li>
+                    <li>SOME de sectorización: Los somes de sector, refiere a que usted y su conjunto de vecinos tiene de 
+                        preferencia solo un meson para hacer sus consultas u solicitudes de horas</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Descripción de somes a traves de mapas -->
+        <section>
+            <h2 class="titulo-mapa">MAPA SECTORIZACIÓN</h2>
+            <p>En el cesfam Hernan Urzua Merino, tenemos la siguiente distribución de sectores coloridos, para poder identificar a través de 
+            estos colores los somes que corresponderá a la zona donde se encuentra su vivienda dentro de RENCA.</p>
+            <p>La distribución de los sectores es la siguiente:</p>
+            <img class="mapa-general" src="/img/mapacompleto.png" alt="mapacompleto">
+        </section>
+
+        <!-- Some rojo -->
+        <section class="sectores-grid">
+            <article class="card-sector">  
+                <h2>Sector Rojo</h2>
+                <p>El sector rojo abarca las siguientes zonas:</p>
+                <img src="/img/sectorrojo.png" alt="sectorrojo">
+            </article>
+
+            <!-- Some amarillo -->
+            <article class="card-sector">  
+                <h2>Sector Amarillo</h2>
+                <p>El sector rojo abarca las siguientes zonas:</p>
+                <img src="/img/sectoramarillo.png" alt="sectoramarillo">
+            </article>
+
+            <!-- Some verde -->
+            <article class="card-sector">  
+                <h2>Sector Verde</h2>
+                <p>El sector rojo abarca las siguientes zonas:</p>
+                <img src="/img/sectorverde.png" alt="sectorverde">
+            </article>
+
+            <!-- Some azul -->
+            <article class="card-sector">  
+                <h2>Sector Azul</h2>
+                <p>El sector rojo abarca las siguientes zonas:</p>
+                <img src="/img/sectorazul.png" alt="sectorazul">
+            </article>
+        </section>
+    </main>
+
+    <!-- Información adicional (horarios diferenciados de atención)-->
+     <div class="extra"> 
+        <h2>Horario de atención SOME</h2>
+        <ul>
+            <li>SOME central: Lunes a Viernes 07:00 - 20:00 / Sábado: 08:00 - 17:00</li>
+            <li>SOMES de sector: Lunes a Jueves 08:00 - 17:00 / Viernes 08:00 - 16:00  </li>
+        </ul>
+        
+    </div>
+
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <div class="footer-column">
+            <h3>CESFAM Dr. Hernan Urzua Merino</h3>
+            <ul>
+                <li>Dirección: Totoral Bajo 1011 - Renca </li>
+                <li>Horario de Atención: Lunes a Viernes 07:00 - 20:00 / Sabado 08:00 - 17:00 </li>
+            </ul>
+        </div>
+    </footer>
+</body>
+</html>

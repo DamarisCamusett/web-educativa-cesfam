@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farmacia</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+    <!-- CABECERA -->
+    <header>
+        <div class="logo">
+            <a href="/index.html">
+                <img src="/img/logowhite.png" alt="Logo">
+            </a>
+        </div>
+    </header>
+
+    <!-- BOTON RETORNO -->
+    <div class="contenedor-retorno">
+        <button class="btn-retorno" onclick="history.back()">
+            <i class="bi bi-caret-left-fill"></i> Volver
+        </button>
+    </div>
+
+    <!-- CONTENIDO -->
+     <!--Titulo -->
+     <main class="contenido-farmacia">
+        <section class="titulo-seccion">
+            <h1>Farmacia</h1>
+        </section>
+    
+        <!-- Descripción función farmacia -->
+        <section class="card-intro">
+            <div class="texto-intro">
+                <h2>Retiro de Medicamentos</h2>
+                <p>La entrega de medicamentos en un CESFAM, es el proceso donde los pacientes que se encuentran inscritos en el sistema público de salud de la comuna, 
+                pueden retirar de manera gratuita los medicamentos recetados por sus medicos tratantes. </p> 
+                
+                <p>Este proceso no solo es un tramite de entrega de medicamentos; 
+                este incluye la validacion de la receta, la preparación de la cantidad según las dosis indicadas y la entrega de información importante para un uso 
+                seguro de estos medicamentos. </p>
+            </div>
+
+        <!-- Imagen de medicamentos -->
+            <div class="imagen-intro">
+                <img src="/img/medicamentos.jpg" alt="medicamentos">
+            </div>
+        </section>
+
+        <!--Titulo -->
+        <section class="titulo-seccion">
+            <h2>Categoría de medicamentos:</h2>
+        </section>
+
+    <!-- Tipos de medicamentos a entregar -->
+        <!-- Descripción medicamentos cronicos -->
+    <section class="grid-farmacia">
+            <article class="card-farmacia">
+                    <h3>1. Medicamentos Crónicos</h3>
+                    <p class="subtitulo">(Para enfermedades cronicas como hipertensión, diabetes, etc.)</p>
+                    <ul>
+                        <li>Requisitos: Carnet de identidad o carnet de control.</li>
+                        <li>Frecuencia: Se entregan para 1 mes de tratamiento.</li>
+                        <li>Respiratorios: Pueden entregarse para 2, 4 o 6 meses según indicación.</li>
+                    </ul>
+            </article>
+
+        <!-- Descripción medicamentos salud mental -->
+            <article class="card-farmacia">
+                <h3>2. Medicamentos de Salud Mental</h3>
+                <ul>
+                    <li>Requisitos: Carnet de identidad del paciente (o de quien retira) y receta física.</li>
+                    <li>Datos en receta: Debe incluir dirección, nombre de quien retira y firma.</li>
+                </ul>
+
+        <!-- Alerta para recordar limitación de medicamentos-->
+                <div class="alerta">
+                <p>IMPORTANTE: Solo se entregan a partir de la fecha indicada en su comprobante anterior. 
+                No se pueden entregar antes de la fecha indicada.</p>
+                </div>
+            </article>
+
+        <!-- Descripción medicamentos temporales -->
+            <article class="card-farmacia">
+                    <h3>3. Tratamientos Temporales </h3>
+                    <p class="subtitulo">(SAR o Medicina General)</p>
+                    <ul>
+                        <li><strong>Si viene del SAR:</strong> Debe presentar obligatoriamente la <strong>Epicrisis</strong> (hoja de resumen de la atención).</li>
+                        <li><strong>Medicina General:</strong> Solo necesita su carnet de identidad.</li>
+                    </ul>
+            </article>
+    </section>
+
+    <!-- Consejos demostrativos de como interpretar las recetas de despacho -->
+        <section class="seccion-recetas">
+            <div class="titulo-seccion">
+                <h2>¿Comó interpretar tu receta?</h2>
+                <p> Ejemplos de recetas utilizadas:</p>
+            </div>
+
+            <!-- Imagen medicamentos cronicos -->
+            <div class="grid-recetas">
+                <article class="card-receta">
+                    <h3>Receta de medicamentos crónicos</h3>
+                    <img src="/img/recetacronica.jpeg" alt="RecetaCronica">
+                </article>
+            </div>
+
+            <!-- Imagen anticonceptivos -->
+            <div class="grid-recetas">
+                <article class="card-receta">
+                    <h3>Receta de método anticonceptivos</h3>
+                    <img src="/img/recetamatrona.jpeg" alt="RecetaMatrona"> 
+                </article>
+            </div>
+        </section>
+</main>
+  
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <div class="footer-column">
+            <h3>CESFAM Dr. Hernan Urzua Merino</h3>
+            <ul>
+                <li>Dirección: Totoral Bajo 1011 - Renca </li>
+                <li>Horario de Atención: Lunes a Viernes 07:00 - 20:00 / Sabado 08:00 - 17:00 </li>
+            </ul>
+        </div>
+    </footer>
+</body>
+</html>
